@@ -7,11 +7,11 @@
   "cli_name": "google-analytics-solo-pp-cli",
   "creator": {
     "handle": "itsryanarmani",
-    "name": "Pooria Arab"
+    "name": "Ryan Armani"
   },
   "owner": "itsryanarmani",
   "printer": "itsryanarmani",
-  "printer_name": "Pooria Arab",
+  "printer_name": "Ryan Armani",
   "spec_path": "ga4-data-v1beta.json",
   "spec_format": "openapi3",
   "spec_checksum": "sha256:b48c16245386ed6ca4fa15d7dc9c4d3d305bc3bc59dbff95f426cfbcb838e7cf",

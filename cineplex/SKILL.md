@@ -1,7 +1,7 @@
 ---
 name: pp-cineplex
 description: "Printing Press CLI for Cineplex. Cineplex Canada theatrical, ticketing, food, and SCENE+ API. Two auth hosts: subscription key for apis.cineplex."
-author: "Pooria Arab"
+author: "Ryan Armani"
 license: "Apache-2.0"
 argument-hint: "<command> [args] | install cli|mcp"
 allowed-tools: "Read Bash"

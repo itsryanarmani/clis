@@ -1,7 +1,7 @@
 ---
 name: pp-clarity
 description: "Printing Press CLI for Clarity. Export project traffic and behavioral insights from Microsoft Clarity."
-author: "Pooria Arab"
+author: "Ryan Armani"
 license: "Apache-2.0"
 argument-hint: "<command> [args] | install cli|mcp"
 allowed-tools: "Read Bash"

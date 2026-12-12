@@ -1,4 +1,4 @@
-// Copyright 2026 Pooria Arab and contributors. Licensed under Apache-2.0.
+// Copyright 2026 Ryan Armani and contributors. Licensed under Apache-2.0.
 //
 // Hand-written, not printed. The generated promoted_*.go commands (campaigns,
 // ad-groups, ad-group-ads, campaign-budgets, assets, conversion-actions) each

@@ -6,9 +6,9 @@
   "display_name": "Google Ads",
   "cli_name": "google-ads-pp-cli",
   "creator": {
-    "name": "Pooria Arab"
+    "name": "Ryan Armani"
   },
-  "printer_name": "Pooria Arab",
+  "printer_name": "Ryan Armani",
   "spec_url": "https://developers.google.com/google-ads/api/rest/reference/rest",
   "spec_format": "docs",
   "spec_source": "official",

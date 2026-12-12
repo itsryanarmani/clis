@@ -1,4 +1,4 @@
-// Copyright 2026 Pooria Arab and contributors. Licensed under Apache-2.0. See LICENSE.
+// Copyright 2026 Ryan Armani and contributors. Licensed under Apache-2.0. See LICENSE.
 // Hand-authored generic escape hatch. Not generated; safe across regen.
 //
 // GA4's Admin API is a resource-name REST API (~166 methods that collapse to a

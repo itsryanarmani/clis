@@ -1,4 +1,4 @@
-// Copyright 2026 Pooria Arab and contributors. Licensed under Apache-2.0. See LICENSE.
+// Copyright 2026 Ryan Armani and contributors. Licensed under Apache-2.0. See LICENSE.
 // Hand-authored Measurement Protocol commands. Not generated; safe across regen.
 //
 // The Measurement Protocol is a DIFFERENT API from Data/Admin: it ingests
