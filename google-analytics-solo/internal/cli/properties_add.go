@@ -1,4 +1,4 @@
-// Copyright 2026 Pooria Arab and contributors. Licensed under Apache-2.0. See LICENSE.
+// Copyright 2026 Ryan Armani and contributors. Licensed under Apache-2.0. See LICENSE.
 // Hand-authored novel command. generate --force preserves implemented bodies.
 //
 // `properties add <name> <id>` registers a property alias. It shares the local

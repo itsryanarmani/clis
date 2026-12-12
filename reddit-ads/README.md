@@ -43,7 +43,7 @@ Response | Description
 - **Rate limits:** Exceeding request limits may result in temporary throttling.
 - **Functionality restrictions:** Unless explicitly stated, alpha or beta products aren't supported in the Reddit Ads API.
 
-Created by [@itsryanarmani](https://github.com/itsryanarmani) (Pooria Arab).
+Created by [@itsryanarmani](https://github.com/itsryanarmani) (Ryan Armani).
 
 ## Install
 

@@ -2,7 +2,7 @@
 
 
 
-Created by [@itsryanarmani](https://github.com/itsryanarmani) (Pooria Arab).
+Created by [@itsryanarmani](https://github.com/itsryanarmani) (Ryan Armani).
 
 ## Install
 

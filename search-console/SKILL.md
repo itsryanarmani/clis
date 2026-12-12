@@ -1,7 +1,7 @@
 ---
 name: search-console
 description: "Launch a new domain into Google Search Console, Bing Webmaster Tools and IndexNow: verify ownership over DNS, submit the sitemap, send URLs. Trigger phrases: `launch this domain in search console`, `verify a domain in Google and Bing`, `submit a sitemap to Bing`, `send URLs to IndexNow`, `index a new site`."
-author: "Pooria Arab"
+author: "Ryan Armani"
 license: "Apache-2.0"
 argument-hint: "<command> [args]"
 allowed-tools: "Read Bash"

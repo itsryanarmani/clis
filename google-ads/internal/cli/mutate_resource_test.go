@@ -1,4 +1,4 @@
-// Copyright 2026 Pooria Arab and contributors. Licensed under Apache-2.0.
+// Copyright 2026 Ryan Armani and contributors. Licensed under Apache-2.0.
 
 package cli
 

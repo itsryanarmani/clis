@@ -1,4 +1,4 @@
-// Copyright 2026 Pooria Arab and contributors. Licensed under Apache-2.0.
+// Copyright 2026 Ryan Armani and contributors. Licensed under Apache-2.0.
 //
 // Hand-written, not printed. Meta's Graph API is node/edge shaped, not
 // path-per-resource shaped: every object (campaign, ad set, ad, creative,

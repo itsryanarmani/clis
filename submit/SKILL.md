@@ -1,7 +1,7 @@
 ---
 name: submit
 description: "Directory-submission copilot and tracker: render the copy kit, track (site x directory) status, verify listings, submit to Launching Next. Trigger phrases: `render the submission kit`, `track a directory submission`, `check a listing`, `submit to launching next`, `submission status`."
-author: "Pooria Arab"
+author: "Ryan Armani"
 license: "Apache-2.0"
 argument-hint: "<command> [args]"
 allowed-tools: "Read Bash"

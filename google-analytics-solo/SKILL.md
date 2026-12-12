@@ -1,7 +1,7 @@
 ---
 name: pp-google-analytics-solo
 description: "Flag-driven GA4 reports, one-command fan-out across every property, and a local cache for offline trends — none of which the raw Data API gives you. Trigger phrases: `run a GA4 report`, `active users for solo-prod`, `compare properties in analytics`, `GA4 realtime`, `use google-analytics`, `run google-analytics`."
-author: "Pooria Arab"
+author: "Ryan Armani"
 license: "Apache-2.0"
 argument-hint: "<command> [args] | install cli|mcp"
 allowed-tools: "Read Bash"

@@ -1,7 +1,7 @@
 ---
 name: pp-google-ads
 description: "Printing Press CLI for Google Ads. CLI for google-ads"
-author: "Pooria Arab"
+author: "Ryan Armani"
 license: "Apache-2.0"
 argument-hint: "<command> [args] | install cli|mcp"
 allowed-tools: "Read Bash"

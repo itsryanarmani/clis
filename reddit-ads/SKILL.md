@@ -1,7 +1,7 @@
 ---
 name: pp-reddit-ads
 description: "Printing Press CLI for Reddit Ads. By accessing or using the Ads API and/or associated Reddit Data, you are agreeing that you have read"
-author: "Pooria Arab"
+author: "Ryan Armani"
 license: "Apache-2.0"
 argument-hint: "<command> [args] | install cli|mcp"
 allowed-tools: "Read Bash"

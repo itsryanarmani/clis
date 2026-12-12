@@ -7,11 +7,11 @@
   "cli_name": "clarity-pp-cli",
   "creator": {
     "handle": "itsryanarmani",
-    "name": "Pooria Arab"
+    "name": "Ryan Armani"
   },
   "owner": "itsryanarmani",
   "printer": "itsryanarmani",
-  "printer_name": "Pooria Arab",
+  "printer_name": "Ryan Armani",
   "spec_path": "clarity-spec.yaml",
   "spec_format": "openapi3",
   "spec_checksum": "sha256:fcce73dbe3bdab4fd6adc081eee9685d3e7c194b12c8a24e4efd3d1414dbbe71",

@@ -1,4 +1,4 @@
-// Copyright 2026 Pooria Arab and contributors. Licensed under Apache-2.0. See LICENSE.
+// Copyright 2026 Ryan Armani and contributors. Licensed under Apache-2.0. See LICENSE.
 // Hand-authored GA4 report cache. Not generated; safe across regen.
 //
 // The `report` command caches each successful run here so `trend` can show a
